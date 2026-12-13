@@ -5,16 +5,14 @@
 - Unity **6000.3.26f1**, **URP**, C#
 - Ввод: **Input System** (`com.unity.inputsystem`)
 
-## Первая настройка проекта
+## Первая настройка
 
-В репозитории хранятся только `Assets/` (скрипты) — `ProjectSettings/` и `Packages/` создаёт Unity.
+Проект (URP-шаблон, `Packages/`, `ProjectSettings/`) уже в репозитории, Input System 1.20 установлен, Active Input Handling = Input System.
 
-1. Unity Hub → **New project** → шаблон **Universal 3D (URP)**, версия 6000.3.26f1, в любую временную папку.
-2. Закрой Unity и скопируй из созданного проекта папки `Packages/` и `ProjectSettings/` (и `Assets/Settings/` с URP-ассетами) в корень клона этого репо. Открой клон через Unity Hub → **Add project from disk**.
-3. **Window → Package Manager → Unity Registry → Input System → Install**. На вопрос про новый backend ответь **Yes** (редактор перезапустится).
-4. **Edit → Project Settings → Player → Other Settings → Active Input Handling** = `Input System Package (New)` (или `Both`).
-5. Меню **PPRacing → Apply Recommended Time Settings** (или вручную, см. ниже).
-6. Закоммить `Packages/manifest.json`, `Packages/packages-lock.json`, `ProjectSettings/`.
+1. Клонируй репо, в Unity Hub → **Add project from disk** → папка клона.
+2. Меню **PPRacing → Apply Recommended Time Settings** и закоммить `ProjectSettings/TimeManager.asset` (сейчас там дефолтные 0.02).
+
+`Library/`, `Logs/`, `UserSettings/`, `*.csproj`, `*.slnx` не коммитим — они в `.gitignore`.
 
 ## Настройки физики
 
